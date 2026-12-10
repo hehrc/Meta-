@@ -109,11 +109,7 @@ android.ndk_api = 21
 # (bool) If True, then skip trying to update the Android sdk
 # This can be useful to avoid excess Internet downloads or save time
 # when an update is due and you just want to test/build your package
-# NOTE: local build — set True because buildozer tries to install
-# build-tools;38.0.0rc1 (latest listed) but sdkmanager only has
-# 38.0.0-rc1 (hyphenated) and rejects the unhyphenated name.
-# build-tools 35.0.0 and platforms android-33 were pre-installed manually.
-android.skip_update = True
+android.skip_update = False
 
 # (bool) If True, then automatically accept SDK license
 # agreements. This is intended for automation, and if set to False,
@@ -157,9 +153,7 @@ android.accept_sdk_license = True
 #p4a.branch = master
 
 # (str) python-for-android git clone directory (if empty, it will be automatically cloned)
-# NOTE: local build — git clone of p4a is blocked by this VM's proxy, so use
-# a pre-downloaded p4a source tree (fetched via curl tarball).
-p4a.source_dir = /home/hatch/p4a-src
+#p4a.source_dir =
 
 # (str) The directory in which python-for-android should look for your own build recipes (if any)
 #p4a.local_recipes =
